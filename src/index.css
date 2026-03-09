@@ -1,0 +1,109 @@
+/* Centralização da tela inteira */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+  color: #334e68;
+}
+
+/* Card do Formulário */
+.card {
+  background: #70b0ef;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+h1 {
+  margin-bottom: 25px;
+  color: #102a43;
+  text-align: center;
+}
+
+/* Inputs elegantes */
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input:focus {
+  border: 2px solid #627d98;
+}
+
+/* Botão Cadastrar */
+.btn-save {
+  width: 100%;
+  padding: 14px;
+  background-color: #243b53;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-save:hover {
+  background-color: #102a43;
+}
+
+/* Lista de Hospitais */
+.list {
+  width: 100%;
+  max-width: 600px;
+  list-style: none;
+  padding: 0;
+}
+
+.list-item {
+  background: #70b0ef;
+  margin-bottom: 12px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* Botões de Ação */
+.btn-edit {
+  background-color: #d9e2ec;
+  color: #334e68;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-delete:hover {
+  background-color: #f5c6cb;
+}
